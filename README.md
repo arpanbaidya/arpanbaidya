@@ -10,9 +10,9 @@ This GitHub profile documents my learning journey — including DSA practice, sm
 ## 🔧 Tools & Technologies
 Languages
 
-Java (primary for DSA)
+JavaScript (primary for DSA)
 
-JavaScript
+Java
 
 Python
 
